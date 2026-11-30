@@ -49,14 +49,19 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4
         with:
           # Packages sur une seule ligne (le YAML multiligne cassait sdkmanager).
+          # v4 change le defaut cmdline-tools (15859902); on garde le defaut v3
+          # (12266719) qui a deja produit nos APK tags.
+          cmdline-tools-version: "12266719"
           packages: "platforms;android-34 build-tools;34.0.0 ndk;26.3.11579264"
 
-      - uses: gradle/actions/setup-gradle@v3
+      - uses: gradle/actions/setup-gradle@v5
         with:
           gradle-version: "8.7"
+          # Pas de gradle-wrapper.jar dans le depot; le job invoque gradle directement.
+          validate-wrappers: false
 
       - name: Install gomobile
         run: |

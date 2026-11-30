@@ -33,3 +33,9 @@ updates:
       - "github-actions"
     commit-message:
       prefix: "ci"
+    # gradle/actions v6 moves caching to a closed-source component and
+    # requires accepting new terms of use. Stay on v5; ignore majors.
+    ignore:
+      - dependency-name: "gradle/actions"
+        update-types:
+          - "version-update:semver-major"
