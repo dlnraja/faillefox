@@ -19,7 +19,7 @@
     "FileSubType": "00"
   },
   "StringInfo": {
-    "Comments": "Faillefox — un VRAI pare-feu libre et multiplateforme (Windows/Android/Linux). Né en réaction à la parodie faillefox.com (elle-même issue d'une séquence de CNews du 16/06/2026). Code source ouvert, sans télémétrie, sans comportement caché.",
+    "Comments": "Faillefox — un VRAI pare-feu libre et multiplateforme (Windows/Android/Linux). Né en réaction à la parodie faillefox.com. Code source ouvert, sans télémétrie, sans comportement caché.",
     "CompanyName": "dlnraja",
     "FileDescription": "Faillefox — Pare-feu multiplateforme",
     "FileVersion": "0.20.0.0",

@@ -7,8 +7,7 @@ cible et les choix techniques validés.
 
 Construire un pare-feu personnel **réel**, libre et multiplateforme
 (Windows / Android / Linux), piloté par application, avec une UI unifiée —
-en réaction à la parodie `faillefox.com` (elle-même issue d'une perle de
-CNews, 16/06/2026 — voir le README).
+en réaction à la parodie `faillefox.com` (voir le README).
 
 ## 2. Décisions de conception
 

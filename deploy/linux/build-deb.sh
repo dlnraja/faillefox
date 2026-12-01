@@ -39,7 +39,7 @@ cat > "${DEST}/DEBIAN/control" <<EOF
 Package: faillefox
 Version: ${VERSION}
 Architecture: amd64
-Maintainer: dlnraja <dylan.rajasekaram@gmail.com>
+Maintainer: dlnraja <dlnraja@users.noreply.github.com>
 Section: net
 Priority: optional
 Description: Faillefox - pare-feu libre et multiplateforme

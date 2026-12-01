@@ -17,23 +17,15 @@ Son nom est un clin d'œil : il naît en **réaction** à la parodie
 « *Faillefox fait tout. Sauf vous protéger.* ». Notre version, elle,
 protège réellement.
 
-## L'origine de l'histoire
+## L'origine du nom
 
-- **16 juin 2026** : sur CNews, l'essayiste Joseph Macé-Scaron, invité pour
-  parler d'IA, s'embrouille en direct et prononce :
-  > *« Fox, on a détecté de près de 300 failles dans Fox […] C'est le parfeu.
-  > C'est le parfeu pour tout… pardonnez-moi. »**
-  
-  ([Source — YouTube CNews, 16/06/2026](https://www.youtube.com/watch?v=aZZGPZ4l0_Q))
-- À la suite de cette séquence, le site
-  **[faillefox.com](https://faillefox.com)** apparaît : une parodie de
-  pare-feu qui « fait tout sauf protéger », affichant « 461 failles incluses ».
+- Le site **[faillefox.com](https://faillefox.com)** est une parodie de
+  pare-feu qui « fait tout sauf protéger ».
 - **Faillefox (ce dépôt)** prend l'idée à contre-pied : si un « pare-feu pour
   tout » existe en blague, pourquoi n'existerait-il pas **pour de vrai**,
   en libre, multiplateforme et efficace ?
 
-> Ce projet n'est pas affilié à CNews, à M. Macé-Scaron ni au site parodique
-> faillefox.com. Les propos cités sont publics et reconnus par leur auteur.
+> Ce projet n'est pas affilié au site parodique faillefox.com.
 
 ## Ce qui rend Faillefox différent
 

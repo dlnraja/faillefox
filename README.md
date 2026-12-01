@@ -28,36 +28,18 @@
 
 ## 📺 D'où vient le nom « Faillefox » ?
 
-Le **16 juin 2026**, sur **CNews**, l'essayiste **Joseph Macé-Scaron** —
-invité pour parler des dangers de l'intelligence artificielle — s'embrouille
-en direct à plusieurs reprises. Il cite des entités aux noms approximatifs
-(« *Anthropique* » pour Anthropic ; des logiciels inventés « *Fable 5 et
-Mythos 5* »), puis glisse vers Firefox :
-
-> *« Fox, on a détecté de près de 300 failles dans Fox […] C'est le parfeu.
-> C'est le parfeu pour tout… pardonnez-moi, c'est un parfeu pour tout. »*
-
-Lui-même reconnaît son embrouille à l'antenne.
-
-**Source vérifiée** : « Joseph Macé-Scaron alerte sur les dangers de
-l'intelligence artificielle », CNews (YouTube), 16/06/2026 —
-**[youtube.com/watch?v=aZZGPZ4l0_Q](https://www.youtube.com/watch?v=aZZGPZ4l0_Q)**
-
-À la suite de cette séquence, le site **[faillefox.com](https://faillefox.com)**
-apparaît : une **parodie** de pare-feu dont le slogan est :
+Le nom est un clin d'œil humoristique à **[faillefox.com](https://faillefox.com)**,
+une **parodie** de pare-feu dont le slogan est :
 
 > *« Pare-feu, navigateur, antivirus, IA : Faillefox fait tout. **Sauf vous
-> protéger.** »* — accompagné de mentions comme « *461 failles incluses* »
-> et « *certifié 0 % sécurisé* ».
+> protéger.** »*
 
 **Ce dépôt prend l'idée à contre-pied.** Puisqu'un « pare-feu pour tout »
 existe en blague, pourquoi n'existerait-il pas **pour de vrai**, en libre,
 multiplateforme, et qui protège effectivement ?
 
-> ⚠️ **Avertissement** : ce projet n'est pas affilié à CNews, à M. Macé-Scaron,
-> ni au site parodique faillefox.com. Le nom est utilisé comme clin d'œil
-> contextuel. Les propos cités sont publics, diffusés à l'antenne et reconnus
-> par leur auteur.
+> ⚠️ **Avertissement** : ce projet n'est pas affilié au site parodique
+> faillefox.com. Le nom est utilisé comme clin d'œil.
 
 ---
 

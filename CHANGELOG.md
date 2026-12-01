@@ -323,7 +323,7 @@ Rien pour l'instant.## [v0.7.0] - 2026-06-21
 - CI GitHub Actions sur matrice Ubuntu / Windows / macOS (build + vet + test).
 - Lint golangci-lint v2.12 (compatible Go 1.26).
 - Release multi-plateforme automatique (6 binaires + SHA256SUMS).
-- README avec l'histoire vérifiée (CNews 16/06/2026 + source YouTube) et
+- README avec l'origine du nom et
   comparatif aux projets OSS (OpenSnitch, NetGuard, simplewall, RethinkDNS).
 
 [Non publié]: https://github.com/dlnraja/faillefox/compare/v0.5.0...HEAD

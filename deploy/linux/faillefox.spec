@@ -57,5 +57,5 @@ getent passwd faillefox >/dev/null || useradd -r -g faillefox -s /sbin/nologin \
 %attr(0755,faillefox,faillefox) %{_sharedstatedir}/%{name}
 
 %changelog
-* Sat Jun 21 2026 dlnraja <dylan.rajasekaram@gmail.com> - 0.7.1-1
+* Sat Jun 21 2026 dlnraja <dlnraja@users.noreply.github.com> - 0.7.1-1
 - Packaging RPM initial : binaire + service systemd + utilisateur dédié.
